@@ -313,13 +313,13 @@ The Hebbian layer (`hebbian_layer.py`, 1343 lines) provides five modules:
 | **numpy** | Required for all modules — need `numpy` in container |
 | **CuPy** | Optional (CUDA kernel) — only available on GPU hosts, gracefully degrades |
 | **NetworkX** | Optional (cluster detection) — pure Python, easy to add |
-| **PLATO URL hardcoded** | `PLATO_BASE = "http://147.224.38.131:8847"` — needs env var override for Docker networking |
+| **PLATO URL hardcoded** | `PLATO_BASE = "http://<BOAT_IP>:8847"` — needs env var override for Docker networking |
 | **requests lib** | Used for PLATO API calls — need in requirements |
 | **No Dockerfile yet** | Need to create one for the hebbian service |
 
 ### Recommended Integration Path
 
-1. **Fix PLATO_BASE** — Change to `PLATO_BASE = os.environ.get("PLATO_URL", "http://147.224.38.131:8847")`
+1. **Fix PLATO_BASE** — Change to `PLATO_BASE = os.environ.get("PLATO_URL", "http://<BOAT_IP>:8847")`
 2. **Create `Dockerfile`** for hebbian-layer with numpy, requests, optional cupy/networkx
 3. **Add to `docker-compose.yml`** as a new service depending on plato + router
 4. **Wire into router** — HebbianRouter provides routing suggestions that fleet-router can query

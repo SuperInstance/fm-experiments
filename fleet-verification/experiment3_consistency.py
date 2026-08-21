@@ -20,7 +20,7 @@ from collections import defaultdict
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'sheaf-h1'))
 from cohomology import compute_sheaf_cohomology
 
-PLATO_URL = "http://147.224.38.131:8847"
+PLATO_URL = "http://<BOAT_IP>:8847"
 
 
 def get_all_room_tiles():

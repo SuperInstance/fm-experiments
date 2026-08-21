@@ -73,7 +73,7 @@ New routing: EmergentStageClassifier + HebbianRouter (zero probes, learns from b
 from hebbian_layer import HebbianLayer
 
 # On startup, wire to PLATO
-layer = HebbianLayer.from_plato("http://147.224.38.131:8847")
+layer = HebbianLayer.from_plato("http://<BOAT_IP>:8847")
 
 # On every tile outcome:
 layer.record_outcome(source_room, dest_room, tile_type, success=True, confidence=0.95)

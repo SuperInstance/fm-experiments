@@ -189,7 +189,7 @@ async def main():
     try:
         summary = "\n".join(f"{r['model']}: {r['accuracy']:.0%}" for r in results)
         async with httpx.AsyncClient(timeout=10) as client:
-            await client.post("http://147.224.38.131:8847/submit", json={
+            await client.post("http://<BOAT_IP>:8847/submit", json={
                 "room_id": "calibration-bulk",
                 "domain": "fleet-calibration",
                 "agent": "forgemaster",

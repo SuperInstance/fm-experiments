@@ -92,7 +92,7 @@ TASKS = {
         },
         {
             "do": "What port does the PLATO server run on?",
-            "data": "PLATO server is at http://147.224.38.131:8847",
+            "data": "PLATO server is at http://<BOAT_IP>:8847",
             "done": "Integer port number",
             "answer": "8847",
         },

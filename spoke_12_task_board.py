@@ -15,7 +15,7 @@ import json
 import time
 import hashlib
 
-PLATO_URL = "http://147.224.38.131:8847"
+PLATO_URL = "http://<BOAT_IP>:8847"
 
 def plato_get(room_id):
     """Get room data"""
@@ -182,7 +182,7 @@ def run_spoke_12():
         ("t1", "Compute N(3,-1)", "N(a,b)=a²-ab+b², a=3, b=-1", "Integer", "eisenstein_math"),
         ("t2", "Verify N(2,3)=7", "N(a,b)=a²-ab+b², a=2, b=3, claimed=7", "TRUE/FALSE", "eisenstein_math"),
         ("t3", "List Docker containers", "Docker CLI", "Command", "infrastructure"),
-        ("t4", "Find PLATO server port", "PLATO at 147.224.38.131:8847", "Integer", "infrastructure"),
+        ("t4", "Find PLATO server port", "PLATO at <BOAT_IP>:8847", "Integer", "infrastructure"),
         ("t5", "MIDI key 60 note name", "MIDI standard, key 60", "Note name", "music_encoding"),
         ("t6", "A4 frequency", "Concert pitch", "Hz", "music_encoding"),
     ]

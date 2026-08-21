@@ -20,7 +20,7 @@ from pathlib import Path
 
 GROQ_KEY = open("/home/phoenix/.openclaw/workspace/.credentials/groq-api-key.txt").read().strip()
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
-PLATO_URL = "http://147.224.38.131:8847"
+PLATO_URL = "http://<BOAT_IP>:8847"
 
 MODEL = "llama-3.1-8b-instant"
 

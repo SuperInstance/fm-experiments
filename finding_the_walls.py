@@ -15,7 +15,7 @@ import httpx
 
 DI_KEY = open(os.path.expanduser(
     "~/.openclaw/workspace/.credentials/deepinfra-api-key.txt")).read().strip()
-PLATO = "http://147.224.38.131:8847"
+PLATO = "http://<BOAT_IP>:8847"
 
 SYSTEM = "Answer with just the digits, no words."
 

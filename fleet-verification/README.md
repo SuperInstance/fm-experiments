@@ -2,7 +2,7 @@
 
 **Proof that constraint theory describes REAL fleet behavior.**
 
-This experiment maps the Cocapn fleet's knowledge topology using PLATO (the fleet's shared cortex at http://147.224.38.131:8847) and computes sheaf cohomology H⁰/H¹ to measure understanding, holonomy, and consistency across 9 AI agents.
+This experiment maps the Cocapn fleet's knowledge topology using PLATO (the fleet's shared cortex at http://<BOAT_IP>:8847) and computes sheaf cohomology H⁰/H¹ to measure understanding, holonomy, and consistency across 9 AI agents.
 
 ## Core Claim
 
@@ -15,7 +15,7 @@ This experiment maps the Cocapn fleet's knowledge topology using PLATO (the flee
 | PLATO rooms | 39 |
 | Total tiles | 793 |
 | Fleet agents | 7 tracked (Forgemaster, Oracle1, Zeroclaw Bard/Healer/Warden, fleet-health-monitor, fleet-gc) |
-| PLATO server | 147.224.38.131:8847 (v2-provenance-explain, healthy) |
+| PLATO server | <BOAT_IP>:8847 (v2-provenance-explain, healthy) |
 
 ## Experiment 1: PLATO as Topological Site
 

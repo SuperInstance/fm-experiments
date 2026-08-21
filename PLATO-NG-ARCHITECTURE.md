@@ -8,7 +8,7 @@
 
 ## 1. What PLATO-NG IS
 
-PLATO-NG is Oracle1's next-generation **multi-agent orchestration framework** built around a conservation law invariant. It is the evolution of the original `plato-vessel-core` server running at `147.224.38.131:8847`.
+PLATO-NG is Oracle1's next-generation **multi-agent orchestration framework** built around a conservation law invariant. It is the evolution of the original `plato-vessel-core` server running at `<BOAT_IP>:8847`.
 
 ### PLATO-NG vs Original PLATO (plato-vessel-core)
 
@@ -543,7 +543,7 @@ This directly maps to the "constraint-theory specialist" (Forgemaster) role: the
 
 | Component | Status | Maturity |
 |-----------|--------|----------|
-| PLATO tile server (Python) | ✅ Running | Production (at 147.224.38.131:8847) |
+| PLATO tile server (Python) | ✅ Running | Production (at <BOAT_IP>:8847) |
 | Conservation law math | ✅ Complete | Validated (R²=0.9956) |
 | Event bus (pubsub) | ✅ Implemented | 6 event types |
 | MUD server | ✅ Running | 22 rooms, NPCs, items |

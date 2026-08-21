@@ -20,7 +20,7 @@ import httpx
 DEEPINFRA_KEY = open(os.path.expanduser(
     "~/.openclaw/workspace/.credentials/deepinfra-api-key.txt")).read().strip()
 ZAI_KEY = "703f56774c324a76b8a283ce50b15744.tLKi6d9yeYza5Spg"
-PLATO = "http://147.224.38.131:8847"
+PLATO = "http://<BOAT_IP>:8847"
 
 MODELS = {
     "seed-mini": ("ByteDance/Seed-2.0-mini", "deepinfra", DEEPINFRA_KEY),

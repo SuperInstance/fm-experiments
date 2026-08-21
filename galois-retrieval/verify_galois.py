@@ -26,7 +26,7 @@ PHI = (1 + 5**0.5) / 2
 
 def load_plato_rooms() -> dict[str, int]:
     """Load room metadata from PLATO server."""
-    url = "http://147.224.38.131:8847/rooms"
+    url = "http://<BOAT_IP>:8847/rooms"
     try:
         with urllib.request.urlopen(url, timeout=5) as resp:
             data = json.loads(resp.read().decode())
